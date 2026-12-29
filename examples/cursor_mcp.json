@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "python3",
+      "args": ["-m", "servers.files_server", "--root", "/absolute/path/to/folder"],
+      "cwd": "/absolute/path/to/mcp-servers-collection"
+    },
+    "sqlite": {
+      "command": "python3",
+      "args": ["-m", "servers.sqlite_server", "--db", "/absolute/path/to/database.db"],
+      "cwd": "/absolute/path/to/mcp-servers-collection"
+    },
+    "http": {
+      "command": "python3",
+      "args": ["-m", "servers.http_server", "--allow-domain", "docs.python.org"],
+      "cwd": "/absolute/path/to/mcp-servers-collection"
+    },
+    "time": {
+      "command": "python3",
+      "args": ["-m", "servers.time_server"],
+      "cwd": "/absolute/path/to/mcp-servers-collection"
+    }
+  }
+}

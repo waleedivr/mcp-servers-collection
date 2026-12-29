@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-servers-collection"
+version = "1.0.0"
+description = "Four Model Context Protocol servers (files, SQLite, HTTP, time) in pure Python standard library"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Waleed Mohamed" }]
+keywords = ["mcp", "model-context-protocol", "llm", "agents", "json-rpc", "tools"]
+
+[tool.setuptools]
+packages = ["mcpkit", "servers"]
